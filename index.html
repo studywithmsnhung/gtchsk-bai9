@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HSK 1 · Bài 9 — 你儿子在哪儿工作？ (Con trai anh làm việc ở đâu?)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5/dist/hanzi-writer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.27.0/dist/index.js"></script>
+<style>
+:root{
+  --ivory:#FBF9F4; --ivory-deep:#F4F0E6; --paper:#FFFFFF;
+  --line:#E5DFD2; --line-soft:#EFEADD;
+  --ink:#1E293B; --ink-soft:#334155; --muted:#64748B; --muted-soft:#94A3B8;
+  --burgundy:#8B1538; --burgundy-soft:#F8EBEE; --burgundy-dark:#6B0F2A;
+  --gold:#B8860B; --gold-soft:#FAF5E6; --gold-dark:#92660A;
+  --success:#166534; --success-soft:#F0FDF4;
+  --radius:14px; --radius-sm:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--ivory);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--ivory) radial-gradient(ellipse at top, rgba(139,21,56,.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(184,134,11,.04), transparent 60%);min-height:100vh}
+.container{max-width:1080px;margin:0 auto;padding:48px 24px 100px}
+.zh{font-family:'Noto Serif SC',serif;font-weight:500}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:24px 0 36px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.hero-badge{width:118px;height:118px;border-radius:24px;background:linear-gradient(135deg,var(--burgundy) 0%, var(--burgundy-dark) 55%, var(--gold-dark) 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 12px 28px -10px rgba(139,21,56,.55);position:relative;overflow:hidden}
+.hero-badge::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+.hero-badge .num{font-family:'Cormorant Garamond',serif;font-size:62px;font-weight:700;line-height:1}
+.hero-badge .zh-lesson{font-family:'Noto Serif SC',serif;font-size:14px;letter-spacing:2px;margin-top:2px;opacity:.92}
+.hero-text .eyebrow{display:inline-block;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--burgundy);padding:4px 12px;background:var(--burgundy-soft);border-radius:999px;margin-bottom:14px}
+.hero-text h1{font-family:'Noto Serif SC',serif;font-size:34px;font-weight:600;color:var(--burgundy);line-height:1.2;margin-bottom:8px;letter-spacing:.5px}
+.hero-text .vi-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-style:italic;color:var(--ink-soft);font-weight:500;margin-bottom:12px}
+.hero-text .lead{color:var(--muted);font-size:15px;max-width:640px;line-height:1.65}
+.hero-text .lead em{color:var(--burgundy);font-style:normal;font-weight:600;background:linear-gradient(transparent 60%,var(--burgundy-soft) 60%);padding:0 2px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;font-size:12px;font-weight:600;border-radius:999px;background:var(--gold-soft);color:var(--gold-dark);border:1px solid rgba(184,134,11,.2)}
+.pill::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.pill.burgundy{background:var(--burgundy-soft);color:var(--burgundy);border-color:rgba(139,21,56,.2)}
+.pill.burgundy::before{background:var(--burgundy)}
+.pill.ink{background:#F1F5F9;color:var(--ink-soft);border-color:#E2E8F0}
+.pill.ink::before{background:var(--ink-soft)}
+
+/* TABS NAV */
+.tabs-nav{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:rgba(251,249,244,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:28px;box-shadow:0 4px 12px -4px rgba(30,41,59,.06)}
+.tab-btn{flex:1 1 auto;min-width:fit-content;padding:9px 14px;font-size:13px;font-weight:600;color:var(--muted);background:transparent;border:none;border-radius:var(--radius-sm);cursor:pointer;font-family:inherit;transition:all .2s;white-space:nowrap}
+.tab-btn:hover{background:var(--ivory-deep);color:var(--ink)}
+.tab-btn.active{background:var(--burgundy);color:#fff;box-shadow:0 4px 10px -2px rgba(139,21,56,.4)}
+.tab-btn .num{font-family:'Cormorant Garamond',serif;font-weight:700;margin-right:6px;opacity:.7;font-size:14px}
+.tab-btn.active .num{opacity:1}
+
+/* TAB CONTENT */
+.tab-content{display:none;animation:fadein .35s ease}
+.tab-content.active{display:block}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* COMMON */
+.section-title{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--ink);margin-bottom:6px;letter-spacing:.3px}
+.section-sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+
+/* TAB 1: GOALS */
+.goals-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.goal-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative;transition:transform .2s,box-shadow .2s}
+.goal-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(30,41,59,.12)}
+.goal-num{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:700;color:var(--burgundy);line-height:1;margin-bottom:6px;letter-spacing:1px}
+.goal-title{font-size:17px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--burgundy-soft)}
+.goal-list{list-style:none;padding:0}
+.goal-list li{position:relative;padding-left:18px;font-size:14px;color:var(--ink-soft);margin-bottom:8px;line-height:1.55}
+.goal-list li::before{content:'';position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--burgundy)}
+.goal-list b{color:var(--burgundy);font-family:'Noto Serif SC',serif;font-weight:600}
+
+/* TAB 2: VOCAB */
+.vocab-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.vocab-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:flex-start}
+.vocab-writers{display:flex;gap:10px}
+.writer-cell{width:96px;text-align:center}
+.writer-box{width:96px;height:96px;border:1px dashed var(--line);border-radius:var(--radius-sm);background:var(--ivory);display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.writer-label{font-family:'Noto Serif SC',serif;font-size:13px;color:var(--muted);font-weight:500}
+.writer-btn{display:block;width:100%;margin-top:6px;padding:5px 10px;font-size:11px;font-weight:600;color:#fff;background:var(--burgundy);border:none;border-radius:6px;cursor:pointer;font-family:inherit;transition:background .2s}
+.writer-btn:hover{background:var(--burgundy-dark)}
+.vocab-info{flex:1;min-width:0}
+.vocab-header{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px;margin-bottom:6px}
+.vocab-hz{font-family:'Noto Serif SC',serif;font-size:30px;font-weight:600;color:var(--burgundy)}
+.vocab-py{font-size:17px;font-weight:600;color:var(--gold-dark);font-style:italic}
+.vocab-hv{font-size:13px;color:var(--muted);background:var(--ivory-deep);padding:2px 10px;border-radius:999px}
+.vocab-type{font-size:11px;font-weight:600;color:var(--burgundy);background:var(--burgundy-soft);padding:2px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
+.vocab-mean{font-size:15px;color:var(--ink);font-weight:500;margin-bottom:8px}
+.vocab-comps{font-size:13px;color:var(--ink-soft);background:var(--gold-soft);padding:6px 10px;border-radius:8px;font-family:'Noto Serif SC',serif;margin-bottom:8px;border-left:3px solid var(--gold)}
+.vocab-story{font-size:13px;color:var(--muted);font-style:italic;line-height:1.55;margin-bottom:10px}
+.vocab-ex{background:var(--ivory);border:1px solid var(--line-soft);border-radius:8px;padding:10px 12px}
+.vocab-ex-zh{font-family:'Noto Serif SC',serif;font-size:15px;color:var(--ink);font-weight:500;margin-bottom:3px}
+.vocab-ex-py{font-size:12px;color:var(--gold-dark);font-style:italic;margin-bottom:3px}
+.vocab-ex-vi{font-size:13px;color:var(--muted)}
+
+/* VOCAB PINYIN TOOL (New) */
+.vocab-pinyin-box{margin-top:12px;background:var(--ivory-deep);border:1px dashed var(--line);border-radius:8px;padding:10px 12px}
+.vocab-pinyin-row{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.vocab-pinyin-input{flex:1;min-width:150px;padding:7px 10px;font-size:14px;font-family:'Noto Serif SC',serif;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.vocab-pinyin-input:focus{outline:none;border-color:var(--burgundy)}
+.vocab-pinyin-btn{padding:7px 12px;font-size:12px;font-weight:600;color:var(--burgundy);background:transparent;border:1px solid var(--burgundy);border-radius:6px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.vocab-pinyin-btn:hover{background:var(--burgundy-soft)}
+.vocab-pinyin-out{min-height:22px;font-family:'Noto Serif SC',serif;font-size:16px}
+.vocab-pinyin-out ruby{display:inline-flex;flex-direction:column-reverse;align-items:center;margin:0 2px;line-height:1}
+.vocab-pinyin-out rt{font-family:'Inter',sans-serif;font-size:10px;color:var(--gold-dark);font-style:italic;margin-bottom:2px;font-weight:500}
+
+/* TEACH TOOL */
+.teach-tool{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.teach-tool h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:14px}
+.teach-input-row{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.teach-input{flex:1;min-width:200px;padding:9px 12px;font-size:15px;font-family:'Noto Serif SC',serif;border:1px solid var(--line);border-radius:8px;background:var(--ivory)}
+.teach-input:focus{outline:none;border-color:var(--burgundy)}
+.teach-btn{padding:9px 16px;font-size:13px;font-weight:600;color:#fff;background:var(--burgundy);border:none;border-radius:8px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.teach-btn:hover{background:var(--burgundy-dark)}
+.teach-btn.ghost{background:transparent;color:var(--burgundy);border:1px solid var(--burgundy)}
+.teach-btn.ghost:hover{background:var(--burgundy-soft)}
+.teach-output{padding:14px;background:var(--ivory);border-radius:8px;min-height:50px;font-family:'Noto Serif SC',serif;font-size:20px}
+.teach-output ruby{display:inline-flex;flex-direction:column-reverse;align-items:center;margin:0 2px;line-height:1}
+.teach-output rt{font-family:'Inter',sans-serif;font-size:11px;color:var(--gold-dark);font-style:italic;margin-bottom:2px;font-weight:500}
+
+/* TAB 3: FLASHCARD */
+.fc-wrap{max-width:560px;margin:30px auto}
+.fc-counter{text-align:center;color:var(--muted);font-size:13px;margin-bottom:12px;font-weight:500}
+.fc-counter b{color:var(--burgundy)}
+.fc-card-wrap{perspective:1500px;margin-bottom:18px}
+.fc-card{position:relative;width:100%;min-height:280px;transform-style:preserve-3d;transition:transform .55s;cursor:pointer}
+.fc-card.is-flipped{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;box-shadow:0 8px 22px -10px rgba(30,41,59,.12)}
+.fc-back{transform:rotateY(180deg)}
+.fc-hz{font-family:'Noto Serif SC',serif;font-size:64px;color:var(--burgundy);font-weight:600;margin-bottom:8px;line-height:1}
+.fc-py{font-size:20px;color:var(--gold-dark);font-style:italic;margin-bottom:8px}
+.fc-mean{font-size:20px;color:var(--ink);font-weight:600;margin-bottom:6px}
+.fc-hv{font-size:13px;color:var(--muted);font-style:italic}
+.fc-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.fc-btn{padding:9px 18px;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;transition:all .2s}
+.fc-btn:hover{background:var(--ivory-deep);border-color:var(--burgundy)}
+.fc-btn.primary{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+.fc-btn.primary:hover{background:var(--burgundy-dark)}
+.fc-help{text-align:center;color:var(--muted);font-size:12px;margin-top:14px}
+.fc-help kbd{display:inline-block;padding:1px 6px;background:var(--ivory-deep);border:1px solid var(--line);border-radius:4px;font-family:inherit;font-size:11px;font-weight:600;color:var(--ink)}
+
+/* TAB 4: MATCHING */
+.g-section{margin-bottom:32px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.g-section h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.g-section .g-sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.g2-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-bottom:14px}
+.g2-card{aspect-ratio:5/3;background:var(--ivory);border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:8px;text-align:center;cursor:pointer;font-size:14px;font-weight:500;color:var(--ink);transition:all .2s;user-select:none}
+.g2-card.zh{font-family:'Noto Serif SC',serif;font-size:18px;color:var(--burgundy)}
+.g2-card:hover{background:var(--burgundy-soft);border-color:var(--burgundy)}
+.g2-card.sel{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+.g2-card.matched{background:var(--success-soft);border-color:var(--success);color:var(--success);pointer-events:none;opacity:.6}
+.g2-card.shake{animation:shake .55s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.g-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.g-controls button{padding:8px 14px;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;cursor:pointer;font-family:inherit}
+.g-controls button:hover{background:var(--ivory-deep)}
+.g3-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.g3-col{background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:12px}
+.g3-col h4{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;text-align:center;color:var(--muted);padding:5px 8px;border-radius:999px;margin-bottom:10px}
+.g3-col.zh h4{background:var(--burgundy-soft);color:var(--burgundy)}
+.g3-col.py h4{background:var(--gold-soft);color:var(--gold-dark)}
+.g3-col.vi h4{background:#E0E7FF;color:#3730A3}
+.g3-chips{display:flex;flex-direction:column;gap:6px}
+.g3-chip{padding:8px 10px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-size:13px;text-align:center;cursor:pointer;transition:all .2s;user-select:none}
+.g3-chip.zh{font-family:'Noto Serif SC',serif;color:var(--burgundy);font-size:15px;font-weight:500}
+.g3-chip.py{color:var(--gold-dark);font-style:italic}
+.g3-chip.vi{color:var(--ink-soft)}
+.g3-chip:hover{border-color:var(--burgundy);background:var(--ivory-deep)}
+.g3-chip.sel{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+.g3-chip.matched{background:var(--success-soft);border-color:var(--success);color:var(--success);pointer-events:none;opacity:.55}
+.g-status{text-align:center;font-size:13px;font-weight:600;color:var(--muted);margin-top:10px;min-height:20px}
+.g-status.ok{color:var(--success)}
+.g-status.err{color:var(--burgundy)}
+
+/* TAB 5: PLACES & JOBS */
+.places-formula-box{background:linear-gradient(135deg,var(--burgundy) 0%, var(--burgundy-dark) 100%);color:#fff;padding:18px 22px;border-radius:var(--radius);margin-bottom:18px;font-family:'Noto Serif SC',serif;font-size:18px;text-align:center;line-height:1.7;box-shadow:0 8px 22px -10px rgba(139,21,56,.5)}
+.places-formula-box .label{font-family:'Inter',sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;opacity:.8;margin-bottom:8px;display:block}
+.places-formula-box span{color:var(--gold-soft);font-weight:600}
+.places-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:24px}
+.place-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center;transition:transform .2s,box-shadow .2s}
+.place-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(30,41,59,.12)}
+.place-card .emoji{font-size:28px;margin-bottom:6px;display:block}
+.place-card .zh{font-family:'Noto Serif SC',serif;font-size:18px;color:var(--burgundy);font-weight:600;margin-bottom:2px}
+.place-card .py{font-size:12px;color:var(--gold-dark);font-style:italic;margin-bottom:3px}
+.place-card .vi{font-size:12px;color:var(--muted)}
+.places-section-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin:24px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.tip-card{background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:8px;padding:14px 18px;margin-bottom:14px}
+.tip-card h4{font-size:12px;font-weight:700;color:var(--gold-dark);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px}
+.tip-card p{font-size:14px;color:var(--ink-soft);line-height:1.6}
+.tip-card .zh{font-family:'Noto Serif SC',serif;color:var(--burgundy);font-weight:500}
+.mistake-card{background:var(--burgundy-soft);border-left:4px solid var(--burgundy);border-radius:8px;padding:14px 18px}
+.mistake-card h4{font-size:12px;font-weight:700;color:var(--burgundy);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px}
+.mistake-card .strike{text-decoration:line-through;color:var(--burgundy);opacity:.7;font-family:'Noto Serif SC',serif}
+.mistake-card .ok{color:var(--success);font-weight:600;font-family:'Noto Serif SC',serif}
+
+/* TAB 6: GRAMMAR */
+.gr-point{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:22px}
+.gr-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.gr-num{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--burgundy),var(--burgundy-dark));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;flex-shrink:0}
+.gr-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--ink);line-height:1.3}
+.gr-intro{color:var(--ink-soft);font-size:14px;line-height:1.65;margin-bottom:14px}
+.gr-intro strong{color:var(--burgundy);font-weight:600}
+.formula-mini{background:#1E293B;color:#F8FAFC;font-family:'Noto Serif SC','SF Mono',monospace;font-size:15px;padding:12px 16px;border-radius:8px;margin-bottom:16px;text-align:center;letter-spacing:.5px;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.formula-mini span{color:var(--gold-soft);font-weight:600}
+.gr-examples{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.gr-ex{background:var(--ivory);border:1px solid var(--line-soft);border-radius:8px;padding:10px 14px;display:flex;gap:12px}
+.gr-ex-num{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--burgundy);min-width:24px;line-height:1.2}
+.gr-ex-body{flex:1;min-width:0}
+.gr-ex-zh{font-family:'Noto Serif SC',serif;font-size:15px;color:var(--ink);font-weight:500;margin-bottom:2px}
+.gr-ex-py{font-size:12px;color:var(--gold-dark);font-style:italic;margin-bottom:2px}
+.gr-ex-vi{font-size:12px;color:var(--muted)}
+
+/* TAB 7: DIALOGUES */
+.dlg-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:22px}
+.dlg-head{display:flex;align-items:center;gap:14px;padding:18px 22px;background:linear-gradient(135deg,var(--ivory-deep),var(--paper));border-bottom:1px solid var(--line)}
+.dlg-num{width:36px;height:36px;border-radius:50%;background:var(--burgundy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:18px;flex-shrink:0}
+.dlg-place{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dlg-place-zh{font-family:'Noto Serif SC',serif;font-size:18px;color:var(--burgundy);font-weight:600}
+.dlg-place-vi{font-size:14px;color:var(--muted);font-style:italic}
+.dlg-place-emoji{font-size:22px}
+.dlg-body{padding:20px 22px}
+.dlg-line{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line-soft)}
+.dlg-line:last-child{border-bottom:none}
+.dlg-role{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:#fff;flex-shrink:0}
+.dlg-role.A{background:var(--burgundy)}
+.dlg-role.B{background:var(--gold)}
+.dlg-line-content{flex:1;min-width:0}
+.dlg-zh{font-family:'Noto Serif SC',serif;font-size:17px;color:var(--ink);font-weight:500;margin-bottom:3px}
+.dlg-py{font-size:13px;color:var(--gold-dark);font-style:italic;margin-bottom:3px}
+.dlg-vi{font-size:13px;color:var(--muted)}
+.dlg-footer{padding:14px 22px 20px;background:var(--ivory);border-top:1px solid var(--line-soft)}
+.dlg-teach-row{display:flex;gap:8px;flex-wrap:wrap}
+.dlg-load-btn{padding:7px 14px;font-size:12px;font-weight:600;color:var(--burgundy);background:transparent;border:1px solid var(--burgundy);border-radius:6px;cursor:pointer;font-family:inherit}
+.dlg-load-btn:hover{background:var(--burgundy-soft)}
+
+/* TAB 8: ERRORS */
+.error-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.error-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;border-left:4px solid var(--burgundy)}
+.err-head{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.err-head.wrong{color:var(--burgundy)}
+.err-head.correct{color:var(--success);margin-top:14px}
+.err-desc{font-size:14px;color:var(--ink-soft);line-height:1.6;margin-bottom:10px}
+.err-list{list-style:none;padding:0}
+.err-list li{padding:6px 0;font-family:'Noto Serif SC',serif;font-size:15px}
+.err-list .strike{text-decoration:line-through;color:var(--burgundy);opacity:.7}
+.err-list .strike::before{content:'✗ ';color:var(--burgundy);font-family:'Inter',sans-serif;font-weight:700}
+.err-list .correct-text{color:var(--success)}
+.err-list .correct-text::before{content:'✓ ';color:var(--success);font-family:'Inter',sans-serif;font-weight:700}
+.err-note{font-size:12px;color:var(--muted);font-style:italic;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+
+/* TAB 9: SYNTHESIS */
+.syn-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.syn-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;border-top:4px solid var(--burgundy);transition:transform .2s,box-shadow .2s}
+.syn-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px -12px rgba(30,41,59,.15)}
+.syn-card.theme-gold{border-top-color:var(--gold)}
+.syn-card.theme-ink{border-top-color:var(--ink)}
+.syn-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.syn-flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.step{background:var(--ivory);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;font-family:'Noto Serif SC',serif;color:var(--ink);font-weight:500}
+.step.burgundy{background:var(--burgundy-soft);border-color:var(--burgundy);color:var(--burgundy)}
+.step.gold{background:var(--gold-soft);border-color:var(--gold);color:var(--gold-dark)}
+.arrow{color:var(--muted);font-weight:600;font-size:16px}
+.syn-table{width:100%;border-collapse:collapse;margin-bottom:14px}
+.syn-table th,.syn-table td{padding:8px 10px;text-align:left;font-size:13px;border-bottom:1px solid var(--line-soft)}
+.syn-table th{font-weight:600;color:var(--burgundy);background:var(--burgundy-soft);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.syn-table td.zh{font-family:'Noto Serif SC',serif;color:var(--burgundy);font-weight:500;font-size:14px}
+.syn-table td.py{font-style:italic;color:var(--gold-dark)}
+.syn-mnemonic{background:var(--gold-soft);border-radius:8px;padding:12px 14px;font-size:13px;font-style:italic;color:var(--ink-soft);line-height:1.55;border-left:3px solid var(--gold)}
+.syn-mnemonic strong{color:var(--burgundy);font-family:'Noto Serif SC',serif;font-weight:600;font-style:normal}
+
+/* TOAST */
+.toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;font-size:13px;font-weight:500;opacity:0;pointer-events:none;transition:all .25s;z-index:100;box-shadow:0 8px 20px rgba(30,41,59,.3)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .goals-grid{grid-template-columns:1fr}
+  .gr-examples{grid-template-columns:1fr}
+  .syn-grid{grid-template-columns:1fr}
+  .container{padding:32px 16px 80px}
+  .hero{grid-template-columns:1fr;gap:18px;text-align:center}
+  .hero-badge{margin:0 auto}
+  .hero-text h1{font-size:28px}
+  .hero-text .vi-title{font-size:20px}
+  .vocab-card{grid-template-columns:1fr;gap:14px}
+  .vocab-writers{justify-content:center}
+}
+@media (max-width:640px){
+  .writer-cell{width:80px}
+  .writer-box{width:80px;height:80px}
+  .g3-grid{grid-template-columns:1fr}
+  .fc-hz{font-size:52px}
+  .section-title{font-size:24px}
+  .tab-btn{font-size:12px;padding:8px 10px}
+}
+
+/* PRINT */
+@media print{
+  .tabs-nav,.fc-controls,.g-controls,.writer-btn,.teach-tool,.dlg-load-btn{display:none!important}
+  .tab-content{display:block!important;page-break-before:always}
+  .tab-content:first-of-type{page-break-before:auto}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HERO -->
+<header>
+  <div class="hero">
+    <div class="hero-badge">
+      <div class="num">9</div>
+      <div class="zh-lesson">第九课</div>
+    </div>
+    <div class="hero-text">
+      <div class="eyebrow">HSK 1 · Giáo trình chuẩn</div>
+      <h1 class="zh">你儿子在哪儿工作？</h1>
+      <div class="vi-title">Con trai anh làm việc ở đâu?</div>
+      <p class="lead">Học cách hỏi và trả lời về <em>vị trí</em> của người, vật và <em>nơi làm việc</em>. Làm chủ động từ <em>在</em>, đại từ nghi vấn <em>哪儿</em> và trợ từ <em>呢</em> để hỏi vị trí thật tự nhiên.</p>
+      <div class="hero-meta">
+        <span class="pill burgundy">14 từ vựng</span>
+        <span class="pill">4 điểm ngữ pháp</span>
+        <span class="pill ink">3 hội thoại</span>
+        <span class="pill">Ghép cặp · Vị trí & Nghề nghiệp</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- TABS NAV -->
+<nav class="tabs-nav" role="tablist">
+  <button class="tab-btn active" data-tab="tab1"><span class="num">01</span>Mục tiêu</button>
+  <button class="tab-btn" data-tab="tab2"><span class="num">02</span>Từ vựng & Bút thuận</button>
+  <button class="tab-btn" data-tab="tab3"><span class="num">03</span>Flashcard</button>
+  <button class="tab-btn" data-tab="tab4"><span class="num">04</span>Ghép cặp</button>
+  <button class="tab-btn" data-tab="tab5"><span class="num">05</span>Vị trí & Nghề</button>
+  <button class="tab-btn" data-tab="tab6"><span class="num">06</span>Ngữ pháp</button>
+  <button class="tab-btn" data-tab="tab7"><span class="num">07</span>Hội thoại</button>
+  <button class="tab-btn" data-tab="tab8"><span class="num">08</span>Lỗi sai</button>
+  <button class="tab-btn" data-tab="tab9"><span class="num">09</span>Tổng hợp</button>
+</nav>
+
+<!-- TAB 1: GOALS -->
+<section class="tab-content active" id="tab1">
+  <h2 class="section-title">Mục tiêu bài học</h2>
+  <p class="section-sub">Sau bài này, bạn có thể hỏi vị trí, nói nơi làm việc và nhận biết một số nghề nghiệp cơ bản.</p>
+  <div class="goals-grid">
+    <div class="goal-card">
+      <div class="goal-num">01</div>
+      <div class="goal-title">Giao tiếp</div>
+      <ul class="goal-list">
+        <li>Hỏi vị trí người/vật: <b>... 在哪儿？</b></li>
+        <li>Trả lời vị trí: <b>... 在 + (nơi chốn)</b></li>
+        <li>Hỏi nơi làm việc: <b>你在哪儿工作？</b></li>
+        <li>Giới thiệu nghề: <b>他是医生</b>, <b>他在医院工作</b></li>
+        <li>Dùng <b>呢</b> để hỏi nhanh: <b>他在哪儿呢？</b></li>
+      </ul>
+    </div>
+    <div class="goal-card">
+      <div class="goal-num">02</div>
+      <div class="goal-title">Từ vựng</div>
+      <ul class="goal-list">
+        <li>14 từ trọng tâm bài 9</li>
+        <li>Con vật: <b>猫, 狗</b></li>
+        <li>Đồ vật & vị trí: <b>椅子, 下面, 那儿</b></li>
+        <li>Gia đình & nghề: <b>爸爸, 儿子, 医生</b></li>
+        <li>Nơi chốn & hành động: <b>医院, 工作</b></li>
+      </ul>
+    </div>
+    <div class="goal-card">
+      <div class="goal-num">03</div>
+      <div class="goal-title">Ngữ pháp</div>
+      <ul class="goal-list">
+        <li>Động từ <b>在</b> chỉ vị trí</li>
+        <li>Đại từ nghi vấn <b>哪儿</b></li>
+        <li>Giới từ <b>在</b> + nơi chốn + V</li>
+        <li>Trợ từ nghi vấn <b>呢</b> (2)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TAB 2: VOCAB -->
+<section class="tab-content" id="tab2">
+  <h2 class="section-title">Từ vựng & Bút thuận</h2>
+  <p class="section-sub">Click "Viết" trên mỗi chữ để xem animation bút thuận. Nhập câu vào ô bên dưới để xem pinyin tự động.</p>
+  <div class="vocab-grid" id="vocabGrid"></div>
+
+  <div class="teach-tool">
+    <h3>🎯 Pinyin real-time (Công cụ chung)</h3>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Nhập câu tiếng Trung để hiển thị pinyin có dấu thanh tự động.</p>
+    <div class="teach-input-row">
+      <input class="teach-input" id="teachInput" placeholder="Ví dụ: 我的猫在椅子下面。"/>
+      <button class="teach-btn" onclick="teachRender()">Hiển thị pinyin</button>
+      <button class="teach-btn ghost" onclick="teachClear()">Xoá</button>
+    </div>
+    <div class="teach-output" id="teachOutput"><span style="color:var(--muted);font-size:13px;font-family:'Inter',sans-serif">Pinyin sẽ hiển thị tại đây…</span></div>
+  </div>
+</section>
+
+<!-- TAB 3: FLASHCARD -->
+<section class="tab-content" id="tab3">
+  <h2 class="section-title">Flashcard từ vựng</h2>
+  <p class="section-sub">Nhấn vào thẻ để lật. Dùng phím <kbd>←</kbd> <kbd>→</kbd> để chuyển, <kbd>Space</kbd> để lật.</p>
+  <div class="fc-wrap">
+    <div class="fc-counter">Thẻ <b id="fcIdx">1</b> / <span id="fcTotal">14</span></div>
+    <div class="fc-card-wrap">
+      <div class="fc-card" id="fcCard" onclick="fcFlip()">
+        <div class="fc-face fc-front">
+          <div class="fc-hz zh" id="fcHz">小</div>
+          <div class="fc-py" id="fcPy">xiǎo</div>
+        </div>
+        <div class="fc-face fc-back">
+          <div class="fc-mean" id="fcMean">nhỏ, bé</div>
+          <div class="fc-hv" id="fcHv">Tiểu</div>
+        </div>
+      </div>
+    </div>
+    <div class="fc-controls">
+      <button class="fc-btn" onclick="fcPrev()">← Trước</button>
+      <button class="fc-btn primary" onclick="fcFlip()">Lật thẻ</button>
+      <button class="fc-btn" onclick="fcNext()">Sau →</button>
+      <button class="fc-btn" onclick="fcShuffle()">🔀 Xáo trộn</button>
+    </div>
+    <div class="fc-help">
+      <kbd>←</kbd> <kbd>→</kbd> chuyển · <kbd>Space</kbd>/<kbd>Enter</kbd> lật · Vuốt trên mobile
+    </div>
+  </div>
+</section>
+
+<!-- TAB 4: MATCHING -->
+<section class="tab-content" id="tab4">
+  <h2 class="section-title">Trò chơi ghép cặp</h2>
+  <p class="section-sub">Hai mini-game giúp ôn từ vựng: ghép Hán↔Việt và ghép bộ 3 Hán-Pinyin-Việt.</p>
+
+  <div class="g-section">
+    <h3>Phần 1 · Matching 2: Hán ↔ Việt</h3>
+    <p class="g-sub">Chọn 2 thẻ — một chữ Hán và một nghĩa tiếng Việt khớp với nhau.</p>
+    <div class="g2-grid" id="g2Grid"></div>
+    <div class="g-status" id="g2Status"></div>
+    <div class="g-controls">
+      <button onclick="g2Reset()">🔄 Chơi lại / Xáo thẻ</button>
+      <button onclick="g2Hint()">💡 Gợi ý: hiện 1 cặp</button>
+    </div>
+  </div>
+
+  <div class="g-section">
+    <h3>Phần 2 · Matching 3: Hán – Pinyin – Việt</h3>
+    <p class="g-sub">3 cột chips xáo riêng. Chọn 1 chip mỗi cột — đúng cả 3 sẽ ghép thành công.</p>
+    <div class="g3-grid">
+      <div class="g3-col zh"><h4>Tiếng Trung</h4><div class="g3-chips" id="g3Zh"></div></div>
+      <div class="g3-col py"><h4>Pinyin</h4><div class="g3-chips" id="g3Py"></div></div>
+      <div class="g3-col vi"><h4>Nghĩa Việt</h4><div class="g3-chips" id="g3Vi"></div></div>
+    </div>
+    <div class="g-status" id="g3Status"></div>
+    <div class="g-controls">
+      <button onclick="g3Reset()">🔄 Chơi lại phần 2</button>
+    </div>
+  </div>
+</section>
+
+<!-- TAB 5: PLACES & JOBS -->
+<section class="tab-content" id="tab5">
+  <h2 class="section-title">Vị trí & Nghề nghiệp</h2>
+  <p class="section-sub">Mở rộng vốn từ về địa điểm và nghề nghiệp — kết hợp cấu trúc "在 + nơi chốn + 工作".</p>
+
+  <div class="places-formula-box">
+    <span class="label">Cấu trúc lõi</span>
+    Chủ ngữ + <span>在</span> + Nơi chốn + <span>工作</span>
+  </div>
+  <div class="places-formula-box" style="background:linear-gradient(135deg,var(--gold-dark) 0%, var(--gold) 100%);box-shadow:0 8px 22px -10px rgba(184,134,11,.5)">
+    <span class="label">Mở rộng — giới thiệu nghề</span>
+    Chủ ngữ + <span>是</span> + Nghề nghiệp, + 在 + Nơi + 工作
+  </div>
+
+  <h3 class="places-section-title">📍 Nơi chốn thường gặp</h3>
+  <div class="places-grid" id="placesGrid"></div>
+
+  <h3 class="places-section-title">💼 Nghề nghiệp cơ bản</h3>
+  <div class="places-grid" id="jobsGrid"></div>
+
+  <h3 class="places-section-title">📐 Vị trí (phương vị)</h3>
+  <div class="places-grid" id="posGrid"></div>
+
+  <div class="tip-card">
+    <h4>💡 Mẹo dùng "在"</h4>
+    <p><span class="zh">在</span> là một chữ "đa nhiệm": vừa làm <strong>động từ</strong> (ở/tại) — đứng một mình ("猫在椅子下面"), vừa làm <strong>giới từ</strong> — đứng trước nơi chốn để dẫn vào động từ chính ("在医院工作"). Nhìn cấu trúc, nếu sau 在 còn có động từ khác → 在 là giới từ.</p>
+  </div>
+
+  <div class="mistake-card">
+    <h4>⚠️ Lỗi thường gặp</h4>
+    <p style="font-size:14px;line-height:1.7">
+      <span class="strike">我工作在医院。</span> (Sai — không đảo trật tự)<br>
+      <span class="ok">我在医院工作。</span> (Đúng — 在 + nơi chốn + V)
+    </p>
+  </div>
+</section>
+
+<!-- TAB 6: GRAMMAR -->
+<section class="tab-content" id="tab6">
+  <h2 class="section-title">Ngữ pháp</h2>
+  <p class="section-sub">4 điểm ngữ pháp trọng tâm, mỗi điểm có 8 ví dụ minh hoạ rõ ràng.</p>
+  <div id="grammarBox"></div>
+</section>
+
+<!-- TAB 7: DIALOGUES -->
+<section class="tab-content" id="tab7">
+  <h2 class="section-title">Hội thoại</h2>
+  <p class="section-sub">3 đoạn hội thoại thực tế ứng với 3 tình huống: ở nhà, ở bến xe, gọi điện thoại.</p>
+  <div id="dialogueBox"></div>
+
+  <div class="teach-tool" style="margin-top:18px">
+    <h3>🎯 Pinyin real-time cho hội thoại</h3>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Click "Tải hội thoại mẫu" ở mỗi đoạn trên để nạp vào ô bên dưới, hoặc gõ trực tiếp.</p>
+    <div class="teach-input-row">
+      <input class="teach-input" id="dlgInput" placeholder="Nhập hội thoại tiếng Trung…"/>
+      <button class="teach-btn" onclick="dlgRender()">Hiển thị pinyin</button>
+      <button class="teach-btn ghost" onclick="dlgClear()">Xoá</button>
+    </div>
+    <div class="teach-output" id="dlgOutput"><span style="color:var(--muted);font-size:13px;font-family:'Inter',sans-serif">Pinyin sẽ hiển thị tại đây…</span></div>
+  </div>
+</section>
+
+<!-- TAB 8: ERRORS -->
+<section class="tab-content" id="tab8">
+  <h2 class="section-title">Lỗi sai thường gặp</h2>
+  <p class="section-sub">5 lỗi điển hình khi học bài này — nhận diện sớm để tránh lặp lại.</p>
+  <div class="error-grid">
+
+    <div class="error-box">
+      <div class="err-head wrong">Lỗi 1 · Đặt 在 + nơi chốn SAU động từ</div>
+      <div class="err-desc">Khi 在 làm giới từ, "在 + nơi chốn" phải đứng <strong>trước</strong> động từ chính, không được đặt sau như tiếng Anh ("work at hospital").</div>
+      <ul class="err-list">
+        <li class="strike zh">我工作在医院。</li>
+        <li class="strike zh">他学习在学校。</li>
+      </ul>
+      <div class="err-head correct">Cách sửa</div>
+      <ul class="err-list">
+        <li class="correct-text zh">我在医院工作。</li>
+        <li class="correct-text zh">他在学校学习。</li>
+      </ul>
+      <div class="err-note">Quy tắc: S + 在 + Nơi chốn + V + (O)</div>
+    </div>
+
+    <div class="error-box">
+      <div class="err-head wrong">Lỗi 2 · Nhầm 哪儿 (nǎr) với 那儿 (nàr)</div>
+      <div class="err-desc">Hai chữ rất giống nhưng <strong>khác hẳn nghĩa và thanh điệu</strong>: 哪儿 = đâu (nghi vấn, thanh 3); 那儿 = chỗ đó (chỉ định, thanh 4).</div>
+      <ul class="err-list">
+        <li class="strike zh">猫在那儿？ (ý "ở đâu?")</li>
+        <li class="strike zh">猫在哪儿。(ý "ở chỗ đó")</li>
+      </ul>
+      <div class="err-head correct">Cách sửa</div>
+      <ul class="err-list">
+        <li class="correct-text zh">猫在哪儿？ — Mèo ở đâu?</li>
+        <li class="correct-text zh">猫在那儿。— Mèo ở chỗ đó.</li>
+      </ul>
+      <div class="err-note">Mẹo nhớ: 哪 = thanh 3 (hỏi) ↔ 那 = thanh 4 (chỉ định).</div>
+    </div>
+
+    <div class="error-box">
+      <div class="err-head wrong">Lỗi 3 · Bỏ quên 在 khi nói vị trí</div>
+      <div class="err-desc">Trong tiếng Việt nói "Mèo dưới ghế" hoặc "Mẹ ở nhà" có thể lược bớt; nhưng tiếng Trung <strong>bắt buộc</strong> có 在.</div>
+      <ul class="err-list">
+        <li class="strike zh">猫椅子下面。</li>
+        <li class="strike zh">妈妈家。</li>
+      </ul>
+      <div class="err-head correct">Cách sửa</div>
+      <ul class="err-list">
+        <li class="correct-text zh">猫在椅子下面。</li>
+        <li class="correct-text zh">妈妈在家。</li>
+      </ul>
+    </div>
+
+    <div class="error-box">
+      <div class="err-head wrong">Lỗi 4 · Dùng sai 呢 và 吗</div>
+      <div class="err-desc">Cả 2 đều là trợ từ nghi vấn nhưng dùng <strong>khác nhau</strong>: 吗 cuối câu trần thuật → câu hỏi có/không; 呢 cuối câu hỏi ngắn → hỏi lại vị trí/tình trạng.</div>
+      <ul class="err-list">
+        <li class="strike zh">爸爸在家呢？(ý "Bố có ở nhà không?")</li>
+        <li class="strike zh">他在哪儿吗？(ý "Anh ấy ở đâu?")</li>
+      </ul>
+      <div class="err-head correct">Cách sửa</div>
+      <ul class="err-list">
+        <li class="correct-text zh">爸爸在家吗？— Có ở nhà không?</li>
+        <li class="correct-text zh">他在哪儿呢？— Anh ấy ở đâu vậy?</li>
+      </ul>
+      <div class="err-note">呢 dùng với 哪儿 (có nghi vấn từ); 吗 dùng cho câu hỏi có/không (không có nghi vấn từ).</div>
+    </div>
+
+    <div class="error-box">
+      <div class="err-head wrong">Lỗi 5 · Đảo trật tự "儿子" và sở hữu</div>
+      <div class="err-desc">Khi nói "con trai của bạn", tiếng Trung dùng <strong>người sở hữu trước</strong>: 你 + 儿子. Không thêm 的 sau đại từ nhân xưng cho quan hệ thân thiết.</div>
+      <ul class="err-list">
+        <li class="strike zh">儿子你在哪儿工作？</li>
+        <li class="strike zh">你的儿子在哪儿工作？(không sai, nhưng kém tự nhiên)</li>
+      </ul>
+      <div class="err-head correct">Cách sửa</div>
+      <ul class="err-list">
+        <li class="correct-text zh">你儿子在哪儿工作？</li>
+      </ul>
+      <div class="err-note">Với quan hệ gia đình thân thiết, 的 thường được lược bỏ.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TAB 9: SYNTHESIS -->
+<section class="tab-content" id="tab9">
+  <h2 class="section-title">Tổng hợp · Sơ đồ ghi nhớ</h2>
+  <p class="section-sub">6 ô tổng hợp giúp khái quát toàn bài 9 — học một lần, nhớ lâu.</p>
+
+  <div class="syn-grid">
+
+    <div class="syn-card theme-burgundy">
+      <h3>🎯 3 tình huống giao tiếp</h3>
+      <div class="syn-flow">
+        <div class="step burgundy">Ở nhà</div>
+        <span class="arrow">→</span>
+        <div class="step">Tìm con vật</div>
+      </div>
+      <div class="syn-flow">
+        <div class="step burgundy">Ở bến xe</div>
+        <span class="arrow">→</span>
+        <div class="step">Hỏi nghề & nơi làm</div>
+      </div>
+      <div class="syn-flow">
+        <div class="step burgundy">Gọi điện</div>
+        <span class="arrow">→</span>
+        <div class="step">Hỏi người khác ở đâu</div>
+      </div>
+      <div class="syn-mnemonic"><strong>Mẹo:</strong> Cứ thấy hỏi "ở đâu?" → trong đầu nghĩ ngay đến cấu trúc <strong>... 在哪儿？</strong></div>
+    </div>
+
+    <div class="syn-card theme-gold">
+      <h3>🔑 Cấu trúc lõi nhất</h3>
+      <div class="syn-flow">
+        <div class="step gold">S</div>
+        <span class="arrow">+</span>
+        <div class="step burgundy">在</div>
+        <span class="arrow">+</span>
+        <div class="step">Nơi chốn</div>
+      </div>
+      <div class="syn-flow">
+        <div class="step gold">S</div>
+        <span class="arrow">+</span>
+        <div class="step burgundy">在</div>
+        <span class="arrow">+</span>
+        <div class="step">Nơi chốn</div>
+        <span class="arrow">+</span>
+        <div class="step">V</div>
+      </div>
+      <div class="syn-flow">
+        <div class="step gold">S</div>
+        <span class="arrow">+</span>
+        <div class="step burgundy">在哪儿</div>
+        <span class="arrow">+</span>
+        <div class="step">V (?)</div>
+      </div>
+      <div class="syn-mnemonic"><strong>Quy tắc vàng:</strong> 在 đứng <strong>trước</strong> nơi chốn, không bao giờ đứng sau.</div>
+    </div>
+
+    <div class="syn-card theme-ink">
+      <h3>💼 Nghề & Nơi làm việc</h3>
+      <table class="syn-table">
+        <thead><tr><th>Nghề</th><th>Nơi làm</th><th>Mẫu câu</th></tr></thead>
+        <tbody>
+          <tr><td class="zh">医生</td><td class="zh">医院</td><td>他是医生，在医院工作。</td></tr>
+          <tr><td class="zh">老师</td><td class="zh">学校</td><td>她是老师，在学校工作。</td></tr>
+          <tr><td class="zh">学生</td><td class="zh">学校</td><td>我是学生，在学校学习。</td></tr>
+          <tr><td class="zh">服务员</td><td class="zh">饭馆</td><td>他在饭馆工作。</td></tr>
+        </tbody>
+      </table>
+      <div class="syn-mnemonic"><strong>Lưu ý:</strong> Có thể nói 2 vế bằng dấu phẩy — nhanh và tự nhiên.</div>
+    </div>
+
+    <div class="syn-card theme-burgundy">
+      <h3>📐 Phân biệt 哪儿 ↔ 那儿 ↔ 这儿</h3>
+      <table class="syn-table">
+        <thead><tr><th>Chữ</th><th>Pinyin</th><th>Nghĩa</th></tr></thead>
+        <tbody>
+          <tr><td class="zh">哪儿</td><td class="py">nǎr</td><td>Ở đâu? (hỏi)</td></tr>
+          <tr><td class="zh">那儿</td><td class="py">nàr</td><td>Ở đó/kia</td></tr>
+          <tr><td class="zh">这儿</td><td class="py">zhèr</td><td>Ở đây</td></tr>
+        </tbody>
+      </table>
+      <div class="syn-mnemonic"><strong>Mẹo:</strong> 3 chữ chỉ khác nhau ở thanh điệu và bộ thủ — đọc kỹ <strong>thanh 3 = hỏi</strong>, <strong>thanh 4 = chỉ định</strong>.</div>
+    </div>
+
+    <div class="syn-card theme-gold">
+      <h3>📦 Tất cả 14 từ vựng</h3>
+      <table class="syn-table">
+        <thead><tr><th>Nhóm</th><th>Từ</th></tr></thead>
+        <tbody>
+          <tr><td>Tính từ</td><td class="zh">小</td></tr>
+          <tr><td>Con vật</td><td class="zh">猫 · 狗</td></tr>
+          <tr><td>Vị trí</td><td class="zh">在 · 哪儿 · 那儿 · 下面</td></tr>
+          <tr><td>Đồ vật</td><td class="zh">椅子</td></tr>
+          <tr><td>Gia đình</td><td class="zh">爸爸 · 儿子</td></tr>
+          <tr><td>Nghề/Nơi</td><td class="zh">医生 · 医院 · 工作</td></tr>
+          <tr><td>Trợ từ</td><td class="zh">呢</td></tr>
+        </tbody>
+      </table>
+      <div class="syn-mnemonic"><strong>Học theo nhóm:</strong> 7 nhóm × 2 từ/nhóm = nhớ nhanh hơn học rời.</div>
+    </div>
+
+    <div class="syn-card theme-ink">
+      <h3>⚡ 5 mẫu câu cần thuộc</h3>
+      <table class="syn-table">
+        <thead><tr><th>#</th><th>Mẫu câu</th><th>Nghĩa</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="zh">小猫在哪儿？</td><td>Mèo ở đâu?</td></tr>
+          <tr><td>2</td><td class="zh">他在椅子下面。</td><td>Nó ở dưới ghế.</td></tr>
+          <tr><td>3</td><td class="zh">你在哪儿工作？</td><td>Bạn làm việc ở đâu?</td></tr>
+          <tr><td>4</td><td class="zh">我在医院工作，是医生。</td><td>Tôi làm ở bệnh viện, là bác sĩ.</td></tr>
+          <tr><td>5</td><td class="zh">爸爸在家吗？</td><td>Bố có ở nhà không?</td></tr>
+        </tbody>
+      </table>
+      <div class="syn-mnemonic"><strong>Thuộc 5 mẫu này = nắm trọn bài 9.</strong></div>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<div class="toast" id="toast">Đã sao chép</div>
+
+<script>
+/* ===================== DATA ===================== */
+var vocabData = [
+  {hz:"小",chars:["小"],py:"xiǎo",hv:"Tiểu",type:"Tính từ",mean:"nhỏ, bé",
+   comps:"小猫 · 小狗 · 小学",
+   story:"小 — tượng hình ba chấm nhỏ, hai chấm hai bên + nét giữa → biểu thị sự nhỏ bé, ít.",
+   exZh:"我家有一只小猫。",exPy:"Wǒ jiā yǒu yì zhī xiǎomāo.",exVi:"Nhà tôi có một con mèo nhỏ."},
+  {hz:"猫",chars:["猫"],py:"māo",hv:"Miêu",type:"Danh từ",mean:"con mèo",
+   comps:"小猫 · 大猫 · 熊猫",
+   story:"猫 — bộ 犭(khuyển/động vật) + 苗 gợi âm 'māo'. Tiếng mèo kêu meo meo.",
+   exZh:"猫在椅子下面。",exPy:"Māo zài yǐzi xiàmiàn.",exVi:"Mèo ở dưới ghế."},
+  {hz:"在",chars:["在"],py:"zài",hv:"Tại",type:"Động từ",mean:"ở, tại",
+   comps:"在家 · 在学校",
+   story:"在 — cây cỏ (才) đâm chồi trên đất (土) → tồn tại, hiện diện ở một nơi.",
+   exZh:"我妈妈在家。",exPy:"Wǒ māma zài jiā.",exVi:"Mẹ tôi ở nhà."},
+  {hz:"那儿",chars:["那","儿"],py:"nàr",hv:"Na nhi",type:"Đại từ",mean:"chỗ đó, ở đó/kia",
+   comps:"在那儿 · 那儿很好",
+   story:"那 (kia/đó) + 儿 (hậu tố 儿hoá Bắc Kinh) = chỗ kia. Thanh 4 — chỉ định.",
+   exZh:"小猫在那儿。",exPy:"Xiǎomāo zài nàr.",exVi:"Mèo ở chỗ đó."},
+  {hz:"狗",chars:["狗"],py:"gǒu",hv:"Cẩu",type:"Danh từ",mean:"con chó",
+   comps:"小狗 · 大狗 · 热狗",
+   story:"狗 — bộ 犭(khuyển) + 句 gợi âm 'gǒu'. Là con giáp Tuất.",
+   exZh:"小狗在椅子下面。",exPy:"Xiǎo gǒu zài yǐzi xiàmiàn.",exVi:"Cún ở dưới ghế."},
+  {hz:"椅子",chars:["椅","子"],py:"yǐzi",hv:"Ỷ tử",type:"Danh từ",mean:"cái ghế (tựa)",
+   comps:"小椅子 · 木椅子 · 椅子上",
+   story:"椅 — bộ 木 (gỗ) + 奇 (kỳ — gợi âm). 子 — hậu tố danh từ.",
+   exZh:"猫在椅子上。",exPy:"Māo zài yǐzi shàng.",exVi:"Mèo ở trên ghế."},
+  {hz:"下面",chars:["下","面"],py:"xiàmiàn",hv:"Hạ diện",type:"Danh từ phương vị",mean:"phía dưới, bên dưới",
+   comps:"椅子下面 · 桌子下面 · 下面是",
+   story:"下 (dưới) + 面 (mặt/phía) = bề mặt phía dưới. Đối lập 上面 (phía trên).",
+   exZh:"书在桌子下面。",exPy:"Shū zài zhuōzi xiàmiàn.",exVi:"Sách ở dưới bàn."},
+  {hz:"在",chars:["在"],py:"zài",hv:"Tại",type:"Giới từ",mean:"ở (giới thiệu nơi chốn)",
+   comps:"在医院工作 · 在家吃饭",
+   story:"Khi là giới từ, 在 đứng trước nơi chốn và trước động từ chính.",
+   exZh:"我在医院工作。",exPy:"Wǒ zài yīyuàn gōngzuò.",exVi:"Tôi làm việc ở bệnh viện."},
+  {hz:"哪儿",chars:["哪","儿"],py:"nǎr",hv:"Na nhi",type:"Đại từ nghi vấn",mean:"ở đâu?",
+   comps:"在哪儿 · 去哪儿 · 哪儿都",
+   story:"哪 (nào) + 儿 (儿hoá) = ở đâu. Thanh 3 — câu hỏi.",
+   exZh:"你在哪儿？",exPy:"Nǐ zài nǎr?",exVi:"Bạn ở đâu?"},
+  {hz:"工作",chars:["工","作"],py:"gōngzuò",hv:"Công tác",type:"Động từ / Danh từ",mean:"làm việc; công việc",
+   comps:"工作很忙 · 找工作 · 在医院工作",
+   story:"工 (dụng cụ thợ) + 作 (làm/tạo) = hành động lao động có mục đích. Dùng cả N và V.",
+   exZh:"我爸爸在医院工作。",exPy:"Wǒ bàba zài yīyuàn gōngzuò.",exVi:"Bố tôi làm việc ở bệnh viện."},
+  {hz:"儿子",chars:["儿","子"],py:"érzi",hv:"Nhi tử",type:"Danh từ",mean:"con trai",
+   comps:"我儿子 · 大儿子 · 小儿子",
+   story:"儿 (đứa trẻ — phồn 兒) + 子 (trẻ sơ sinh — hậu tố). Đối: 女儿 (con gái).",
+   exZh:"你儿子在哪儿工作？",exPy:"Nǐ érzi zài nǎr gōngzuò?",exVi:"Con trai bạn làm việc ở đâu?"},
+  {hz:"医院",chars:["医","院"],py:"yīyuàn",hv:"Y viện",type:"Danh từ",mean:"bệnh viện",
+   comps:"大医院 · 去医院 · 医院里",
+   story:"医 (y học — phồn 醫) + 院 (viện, khuôn viên) = nơi chữa bệnh có tổ chức.",
+   exZh:"医院很大。",exPy:"Yīyuàn hěn dà.",exVi:"Bệnh viện rất lớn."},
+  {hz:"医生",chars:["医","生"],py:"yīshēng",hv:"Y sinh",type:"Danh từ",mean:"bác sĩ",
+   comps:"好医生 · 男医生 · 女医生",
+   story:"医 (y học) + 生 (người, người học) = người hành nghề y. Cùng cấu trúc: 学生.",
+   exZh:"我儿子是医生。",exPy:"Wǒ érzi shì yīshēng.",exVi:"Con trai tôi là bác sĩ."},
+  {hz:"爸爸",chars:["爸","爸"],py:"bàba",hv:"Bả bả",type:"Danh từ",mean:"bố, ba",
+   comps:"我爸爸 · 爸爸妈妈 · 老爸",
+   story:"父 (cha) + 巴 (ba — gợi âm). Láy đôi 爸爸 tạo cảm giác thân mật.",
+   exZh:"爸爸在家。",exPy:"Bàba zài jiā.",exVi:"Bố ở nhà."}
+];
+
+var STARTERS = {
+  '小':'小猫在椅子上。',
+  '猫':'我家有一只小猫。',
+  '在':'妈妈在家。',
+  '那儿':'我的杯子在那儿。',
+  '狗':'小狗在椅子下面。',
+  '椅子':'椅子下面是什么？',
+  '下面':'书在桌子下面。',
+  '哪儿':'你在哪儿工作？',
+  '工作':'我在学校工作。',
+  '儿子':'我儿子是医生。',
+  '医院':'爸爸在医院。',
+  '医生':'他是医生，在医院工作。',
+  '爸爸':'爸爸不在家。',
+  '呢':'他在哪儿呢？'
+};
+
+var grammarData = [
+  {num:1,title:'Động từ "在" (zài) — chỉ vị trí',
+   intro:'<strong>在</strong> là động từ, sau nó là từ chỉ vị trí (nơi chốn/phương hướng) để làm vị ngữ, dùng để chỉ vị trí của người/vật. Lúc này 在 đứng <strong>một mình</strong>, không có động từ khác đi kèm.',
+   formula:'S + <span>在</span> + Nơi chốn / Phương hướng',
+   note:'Phủ định: dùng <strong>不在</strong>. Câu hỏi có/không: thêm <strong>吗</strong> ở cuối.',
+   examples:[
+     {zh:'我妈妈在家。',py:'Wǒ māma zài jiā.',vi:'Mẹ tôi ở nhà.'},
+     {zh:'我朋友在学校。',py:'Wǒ péngyou zài xuéxiào.',vi:'Bạn tôi ở trường.'},
+     {zh:'小狗在椅子下面。',py:'Xiǎo gǒu zài yǐzi xiàmiàn.',vi:'Cún ở dưới ghế.'},
+     {zh:'爸爸在医院。',py:'Bàba zài yīyuàn.',vi:'Bố ở bệnh viện.'},
+     {zh:'我的书在桌子上。',py:'Wǒ de shū zài zhuōzi shàng.',vi:'Sách của tôi ở trên bàn.'},
+     {zh:'他不在家。',py:'Tā bú zài jiā.',vi:'Anh ấy không ở nhà.'},
+     {zh:'你爸爸在家吗？',py:'Nǐ bàba zài jiā ma?',vi:'Bố bạn có ở nhà không?'},
+     {zh:'猫在那儿。',py:'Māo zài nàr.',vi:'Mèo ở chỗ đó.'}
+   ]},
+  {num:2,title:'Đại từ nghi vấn "哪儿" (nǎr) — ở đâu?',
+   intro:'<strong>哪儿</strong> dùng trong câu hỏi để hỏi <strong>vị trí</strong> của người/vật. Đặt vào đúng vị trí mà câu trả lời sẽ điền nơi chốn vào.',
+   formula:'S + 在 + <span>哪儿</span>？ &nbsp;|&nbsp; S + 在 + <span>哪儿</span> + V？',
+   note:'Trả lời: thay <strong>哪儿</strong> bằng tên nơi chốn cụ thể. <strong>哪儿</strong> (thanh 3) khác <strong>那儿</strong> (thanh 4 — chỗ đó).',
+   examples:[
+     {zh:'我的杯子在哪儿？',py:'Wǒ de bēizi zài nǎr?',vi:'Cốc của tôi ở đâu?'},
+     {zh:'你的中国朋友在哪儿？',py:'Nǐ de Zhōngguó péngyou zài nǎr?',vi:'Bạn Trung Quốc của bạn ở đâu?'},
+     {zh:'小猫在哪儿？',py:'Xiǎo māo zài nǎr?',vi:'Mèo nhỏ ở đâu?'},
+     {zh:'你在哪儿？',py:'Nǐ zài nǎr?',vi:'Bạn ở đâu?'},
+     {zh:'他在哪儿工作？',py:'Tā zài nǎr gōngzuò?',vi:'Anh ấy làm việc ở đâu?'},
+     {zh:'你儿子在哪儿？',py:'Nǐ érzi zài nǎr?',vi:'Con trai bạn ở đâu?'},
+     {zh:'医院在哪儿？',py:'Yīyuàn zài nǎr?',vi:'Bệnh viện ở đâu?'},
+     {zh:'妈妈在哪儿？',py:'Māma zài nǎr?',vi:'Mẹ ở đâu?'}
+   ]},
+  {num:3,title:'Giới từ "在" (zài) — giới thiệu nơi xảy ra hành động',
+   intro:'<strong>在</strong> còn là <strong>giới từ</strong>. Khi 在 làm giới từ, sau nó là từ chỉ vị trí, rồi đến <strong>động từ chính</strong>. Dùng để giới thiệu địa điểm/nơi chốn xảy ra hành động.',
+   formula:'S + <span>在</span> + Nơi chốn + V + (O)',
+   note:'Nhận biết: sau 在 + nơi chốn còn có <strong>động từ khác</strong> → 在 là giới từ (không phải động từ).',
+   examples:[
+     {zh:'我在朋友家喝茶。',py:'Wǒ zài péngyou jiā hē chá.',vi:'Tôi uống trà ở nhà bạn.'},
+     {zh:'他们在学校看书。',py:'Tāmen zài xuéxiào kàn shū.',vi:'Họ đọc sách ở trường.'},
+     {zh:'我儿子在医院工作。',py:'Wǒ érzi zài yīyuàn gōngzuò.',vi:'Con trai tôi làm việc ở bệnh viện.'},
+     {zh:'我在学校工作。',py:'Wǒ zài xuéxiào gōngzuò.',vi:'Tôi làm việc ở trường.'},
+     {zh:'妈妈在饭馆吃饭。',py:'Māma zài fànguǎn chī fàn.',vi:'Mẹ ăn cơm ở quán ăn.'},
+     {zh:'爸爸在家看电视。',py:'Bàba zài jiā kàn diànshì.',vi:'Bố xem TV ở nhà.'},
+     {zh:'他在商店买东西。',py:'Tā zài shāngdiàn mǎi dōngxi.',vi:'Anh ấy mua đồ ở cửa hàng.'},
+     {zh:'我们在公园跑步。',py:'Wǒmen zài gōngyuán pǎobù.',vi:'Chúng tôi chạy bộ ở công viên.'}
+   ]},
+  {num:4,title:'Trợ từ nghi vấn "呢" (ne) — (2) hỏi vị trí',
+   intro:'<strong>呢</strong> đặt cuối câu, tạo câu hỏi nhanh về <strong>vị trí</strong> của người/vật, hoặc hỏi "còn ... thì sao?" Khi đã có 哪儿 trong câu, thêm 呢 để câu hỏi mềm mại tự nhiên hơn.',
+   formula:'Người / Vật + <span>呢</span>？ &nbsp;|&nbsp; S + 在哪儿 + <span>呢</span>？',
+   note:'Lưu ý: <strong>không kết hợp</strong> với 吗. Câu đã có 呢 thì không thêm 吗.',
+   examples:[
+     {zh:'我的小猫呢？',py:'Wǒ de xiǎo māo ne?',vi:'Mèo của tôi đâu rồi?'},
+     {zh:'我的杯子呢？',py:'Wǒ de bēizi ne?',vi:'Cốc của tôi đâu rồi?'},
+     {zh:'他在哪儿呢？',py:'Tā zài nǎr ne?',vi:'Anh ấy đang ở đâu vậy?'},
+     {zh:'你爸爸呢？',py:'Nǐ bàba ne?',vi:'Còn bố bạn thì sao?'},
+     {zh:'我儿子呢？',py:'Wǒ érzi ne?',vi:'Con trai tôi đâu rồi?'},
+     {zh:'你的书呢？',py:'Nǐ de shū ne?',vi:'Sách của bạn đâu?'},
+     {zh:'小狗在哪儿呢？',py:'Xiǎo gǒu zài nǎr ne?',vi:'Cún ở đâu vậy?'},
+     {zh:'妈妈在哪儿呢？',py:'Māma zài nǎr ne?',vi:'Mẹ ở đâu thế?'}
+   ]}
+];
+
+var dialogueData = [
+  {num:1,placeZh:'在家',placeVi:'Ở nhà',place:'🏠',
+   lines:[
+     {role:'A',zh:'小猫在哪儿？',py:'Xiǎo māo zài nǎr?',vi:'Con mèo đâu rồi?'},
+     {role:'B',zh:'小猫在那儿。',py:'Xiǎo māo zài nàr.',vi:'Nó ở chỗ kia kìa.'},
+     {role:'A',zh:'小狗在哪儿？',py:'Xiǎo gǒu zài nǎr?',vi:'Còn con chó đâu?'},
+     {role:'B',zh:'小狗在椅子下面。',py:'Xiǎo gǒu zài yǐzi xiàmiàn.',vi:'Ở dưới ghế dựa.'}
+   ]},
+  {num:2,placeZh:'在车站',placeVi:'Ở bến xe',place:'🚏',
+   lines:[
+     {role:'A',zh:'你在哪儿工作？',py:'Nǐ zài nǎr gōngzuò?',vi:'Anh làm việc ở đâu?'},
+     {role:'B',zh:'我在学校工作。',py:'Wǒ zài xuéxiào gōngzuò.',vi:'Tôi làm việc ở trường học.'},
+     {role:'A',zh:'你儿子在哪儿工作？',py:'Nǐ érzi zài nǎr gōngzuò?',vi:'Vậy còn con trai anh?'},
+     {role:'B',zh:'我儿子在医院工作，他是医生。',py:'Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng.',vi:'Con trai tôi làm việc ở bệnh viện, nó là bác sĩ.'}
+   ]},
+  {num:3,placeZh:'打电话',placeVi:'Gọi điện thoại',place:'📞',
+   lines:[
+     {role:'A',zh:'你爸爸在家吗？',py:'Nǐ bàba zài jiā ma?',vi:'Cha cô có ở nhà không?'},
+     {role:'B',zh:'不在家。',py:'Bú zài jiā.',vi:'Không có.'},
+     {role:'A',zh:'他在哪儿呢？',py:'Tā zài nǎr ne?',vi:'Ông ấy đâu rồi?'},
+     {role:'B',zh:'他在医院。',py:'Tā zài yīyuàn.',vi:'Ông ấy ở bệnh viện.'}
+   ]}
+];
+
+var PLACES = [
+  {zh:'学校',py:'xuéxiào',vi:'trường học',emoji:'🏫'},
+  {zh:'医院',py:'yīyuàn',vi:'bệnh viện',emoji:'🏥'},
+  {zh:'家',py:'jiā',vi:'nhà',emoji:'🏠'},
+  {zh:'饭馆',py:'fànguǎn',vi:'quán ăn',emoji:'🍴'},
+  {zh:'商店',py:'shāngdiàn',vi:'cửa hàng',emoji:'🏪'},
+  {zh:'公司',py:'gōngsī',vi:'công ty',emoji:'🏢'},
+  {zh:'公园',py:'gōngyuán',vi:'công viên',emoji:'🌳'},
+  {zh:'车站',py:'chēzhàn',vi:'bến xe',emoji:'🚏'}
+];
+
+var JOBS = [
+  {zh:'医生',py:'yīshēng',vi:'bác sĩ',emoji:'👨‍⚕️'},
+  {zh:'老师',py:'lǎoshī',vi:'giáo viên',emoji:'👩‍🏫'},
+  {zh:'学生',py:'xuésheng',vi:'học sinh',emoji:'🎒'},
+  {zh:'服务员',py:'fúwùyuán',vi:'phục vụ viên',emoji:'🧑‍🍳'},
+  {zh:'工人',py:'gōngrén',vi:'công nhân',emoji:'👷'},
+  {zh:'司机',py:'sījī',vi:'tài xế',emoji:'🚗'}
+];
+
+var POSITIONS = [
+  {zh:'上面',py:'shàngmiàn',vi:'phía trên',emoji:'⬆️'},
+  {zh:'下面',py:'xiàmiàn',vi:'phía dưới',emoji:'⬇️'},
+  {zh:'里面',py:'lǐmiàn',vi:'bên trong',emoji:'📦'},
+  {zh:'外面',py:'wàimiàn',vi:'bên ngoài',emoji:'🌐'},
+  {zh:'前面',py:'qiánmiàn',vi:'phía trước',emoji:'▶️'},
+  {zh:'后面',py:'hòumiàn',vi:'phía sau',emoji:'◀️'},
+  {zh:'这儿',py:'zhèr',vi:'ở đây',emoji:'📍'},
+  {zh:'那儿',py:'nàr',vi:'ở đó',emoji:'📌'}
+];
+
+/* ===================== TAB SWITCHING ===================== */
+var writersInitialized = false;
+var gameInited = false;
+
+document.querySelectorAll('.tab-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var t = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});
+    document.querySelectorAll('.tab-content').forEach(function(c){c.classList.remove('active')});
+    btn.classList.add('active');
+    document.getElementById(t).classList.add('active');
+    if(t==='tab2' && !writersInitialized){ initWriters(); writersInitialized=true; }
+    if(t==='tab4' && !gameInited){ g2Reset(); g3Reset(); gameInited=true; }
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+
+/* ===================== RENDER VOCAB ===================== */
+function renderVocab(){
+  var grid = document.getElementById('vocabGrid');
+  var html = '';
+  vocabData.forEach(function(v,i){
+    var writers = '';
+    v.chars.forEach(function(c,j){
+      writers += '<div class="writer-cell">'+
+        '<div class="writer-box" id="hw-'+i+'-'+j+'"></div>'+
+        '<div class="writer-label zh">'+c+'</div>'+
+        '<button class="writer-btn" onclick="animChar('+i+','+j+')">▶ Viết '+c+'</button>'+
+      '</div>';
+    });
+    html += '<div class="vocab-card">'+
+      '<div class="vocab-writers">'+writers+'</div>'+
+      '<div class="vocab-info">'+
+        '<div class="vocab-header">'+
+          '<div class="vocab-hz zh">'+v.hz+'</div>'+
+          '<div class="vocab-py">'+v.py+'</div>'+
+          '<div class="vocab-hv">'+v.hv+'</div>'+
+          '<div class="vocab-type">'+v.type+'</div>'+
+        '</div>'+
+        '<div class="vocab-mean">'+v.mean+'</div>'+
+        '<div class="vocab-comps zh">'+v.comps+'</div>'+
+        '<div class="vocab-story">'+v.story+'</div>'+
+        '<div class="vocab-ex">'+
+          '<div class="vocab-ex-zh zh">'+v.exZh+'</div>'+
+          '<div class="vocab-ex-py">'+v.exPy+'</div>'+
+          '<div class="vocab-ex-vi">'+v.exVi+'</div>'+
+        '</div>'+
+        '<div class="vocab-pinyin-box">'+
+          '<div class="vocab-pinyin-row">'+
+            '<input class="vocab-pinyin-input" id="vpIn-'+i+'" oninput="renderVocabPinyin('+i+')" placeholder="Gõ thử câu với từ \''+v.hz+'\' để xem pinyin..." />'+
+            '<button class="vocab-pinyin-btn" onclick="clearVocabPinyin('+i+')">Xoá</button>'+
+          '</div>'+
+          '<div class="vocab-pinyin-out" id="vpOut-'+i+'"></div>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
+  });
+  grid.innerHTML = html;
+}
+
+function renderVocabPinyin(i) {
+  var t = document.getElementById('vpIn-'+i).value.trim();
+  var out = document.getElementById('vpOut-'+i);
+  if(!t) { out.innerHTML = ''; return; }
+  renderRuby(t, out);
+}
+function clearVocabPinyin(i) {
+  document.getElementById('vpIn-'+i).value = '';
+  document.getElementById('vpOut-'+i).innerHTML = '';
+}
+
+var writers = {};
+function initWriters(){
+  var size = window.innerWidth <= 640 ? 80 : 96;
+  vocabData.forEach(function(v,i){
+    v.chars.forEach(function(c,j){
+      var id = 'hw-'+i+'-'+j;
+      var el = document.getElementById(id);
+      if(!el) return;
+      try{
+        writers[id] = HanziWriter.create(id, c, {
+          width:size, height:size, padding:4,
+          strokeAnimationSpeed:1.4, delayBetweenStrokes:140,
+          strokeColor:'#1E293B', radicalColor:'#8B1538',
+          outlineColor:'#E5DFD2', showOutline:true
+        });
+      }catch(e){}
+    });
+  });
+}
+function animChar(i,j){
+  var id = 'hw-'+i+'-'+j;
+  if(writers[id]) writers[id].animateCharacter();
+}
+
+/* ===================== PINYIN REAL-TIME ===================== */
+function getPinyin(text){
+  if(typeof pinyinPro==='undefined' && typeof window.pinyinPro==='undefined') return [];
+  var pp = window.pinyinPro || pinyinPro;
+  try{
+    return pp.pinyin(text,{type:'array',toneType:'symbol'});
+  }catch(e){ return []; }
+}
+function renderRuby(text, el){
+  var arr = getPinyin(text);
+  var out = '';
+  for(var i=0;i<text.length;i++){
+    var ch = text[i];
+    var p = arr[i] || '';
+    if(/[一-鿿]/.test(ch)){
+      out += '<ruby>'+ch+'<rt>'+p+'</rt></ruby>';
+    } else {
+      out += ch;
+    }
+  }
+  el.innerHTML = out;
+}
+function teachRender(){
+  var t = document.getElementById('teachInput').value.trim();
+  if(!t){ teachClear(); return; }
+  renderRuby(t, document.getElementById('teachOutput'));
+}
+function teachClear(){
+  document.getElementById('teachInput').value='';
+  document.getElementById('teachOutput').innerHTML = '<span style="color:var(--muted);font-size:13px;font-family:\'Inter\',sans-serif">Pinyin sẽ hiển thị tại đây…</span>';
+}
+function dlgRender(){
+  var t = document.getElementById('dlgInput').value.trim();
+  if(!t){ dlgClear(); return; }
+  renderRuby(t, document.getElementById('dlgOutput'));
+}
+function dlgClear(){
+  document.getElementById('dlgInput').value='';
+  document.getElementById('dlgOutput').innerHTML = '<span style="color:var(--muted);font-size:13px;font-family:\'Inter\',sans-serif">Pinyin sẽ hiển thị tại đây…</span>';
+}
+
+/* ===================== FLASHCARD ===================== */
+var fcOrder = vocabData.map(function(_,i){return i;});
+var fcCur = 0;
+var fcFlipped = false;
+function updateFlashcard(){
+  var v = vocabData[fcOrder[fcCur]];
+  document.getElementById('fcHz').textContent = v.hz;
+  document.getElementById('fcPy').textContent = v.py;
+  document.getElementById('fcMean').textContent = v.mean;
+  document.getElementById('fcHv').textContent = v.hv;
+  document.getElementById('fcIdx').textContent = fcCur+1;
+  document.getElementById('fcTotal').textContent = fcOrder.length;
+  fcFlipped = false;
+  document.getElementById('fcCard').classList.remove('is-flipped');
+}
+function fcFlip(){
+  fcFlipped = !fcFlipped;
+  document.getElementById('fcCard').classList.toggle('is-flipped', fcFlipped);
+}
+function fcNext(){
+  fcCur = (fcCur+1) % fcOrder.length;
+  updateFlashcard();
+}
+function fcPrev(){
+  fcCur = (fcCur-1+fcOrder.length) % fcOrder.length;
+  updateFlashcard();
+}
+function fcShuffle(){
+  for(var i=fcOrder.length-1;i>0;i--){
+    var j = Math.floor(Math.random()*(i+1));
+    var tmp = fcOrder[i]; fcOrder[i]=fcOrder[j]; fcOrder[j]=tmp;
+  }
+  fcCur = 0;
+  updateFlashcard();
+  showToast('Đã xáo trộn 14 thẻ');
+}
+document.addEventListener('keydown',function(e){
+  if(!document.getElementById('tab3').classList.contains('active')) return;
+  if(e.key==='ArrowRight'){ fcNext(); e.preventDefault(); }
+  else if(e.key==='ArrowLeft'){ fcPrev(); e.preventDefault(); }
+  else if(e.key===' '||e.key==='Enter'){ fcFlip(); e.preventDefault(); }
+});
+// touch swipe
+(function(){
+  var tx=0;
+  var card = document.getElementById('fcCard');
+  card.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  card.addEventListener('touchend',function(e){
+    var dx=e.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>60){ if(dx<0) fcNext(); else fcPrev(); }
+  });
+})();
+
+/* ===================== GAME MATCHING 2 ===================== */
+var g2First = null;
+var g2Lock = false;
+function g2Reset(){
+  g2First = null; g2Lock=false;
+  var grid = document.getElementById('g2Grid');
+  var items = [];
+  vocabData.forEach(function(v,i){
+    items.push({pid:i,type:'zh',text:v.hz});
+    items.push({pid:i,type:'vi',text:v.mean});
+  });
+  for(var i=items.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)); var t=items[i];items[i]=items[j];items[j]=t;}
+  grid.innerHTML = items.map(function(it){
+    return '<div class="g2-card '+(it.type==='zh'?'zh':'')+'" data-pid="'+it.pid+'" data-type="'+it.type+'">'+it.text+'</div>';
+  }).join('');
+  Array.from(grid.children).forEach(function(c){c.addEventListener('click',function(){g2Click(c);});});
+  document.getElementById('g2Status').textContent = '';
+  document.getElementById('g2Status').className = 'g-status';
+}
+function g2Click(c){
+  if(g2Lock) return;
+  if(c.classList.contains('matched')) return;
+  if(c===g2First){ c.classList.remove('sel'); g2First=null; return; }
+  c.classList.add('sel');
+  if(!g2First){ g2First=c; return; }
+  var a=g2First, b=c;
+  
+  var isMatch = false;
+  if(a.dataset.type !== b.dataset.type){
+    if(a.dataset.pid === b.dataset.pid) {
+      isMatch = true;
+    } else if(vocabData[a.dataset.pid].hz === vocabData[b.dataset.pid].hz) {
+      isMatch = true; // Support identical Hanzi duplicated logic
+    }
+  }
+
+  if(isMatch){
+    setTimeout(function(){
+      a.classList.add('matched'); b.classList.add('matched');
+      a.classList.remove('sel'); b.classList.remove('sel');
+      g2First=null;
+      var done = Array.from(document.querySelectorAll('#g2Grid .g2-card')).every(function(x){return x.classList.contains('matched');});
+      if(done){
+        document.getElementById('g2Status').textContent='🎉 Hoàn thành! Bạn đã ghép đúng tất cả các cặp.';
+        document.getElementById('g2Status').className='g-status ok';
+      } else {
+        document.getElementById('g2Status').textContent='✓ Ghép đúng!';
+        document.getElementById('g2Status').className='g-status ok';
+      }
+    },200);
+  } else {
+    g2Lock=true;
+    a.classList.add('shake'); b.classList.add('shake');
+    document.getElementById('g2Status').textContent='✗ Chưa đúng, thử lại.';
+    document.getElementById('g2Status').className='g-status err';
+    setTimeout(function(){
+      a.classList.remove('sel','shake'); b.classList.remove('sel','shake');
+      g2First=null; g2Lock=false;
+    },650);
+  }
+}
+function g2Hint(){
+  var cards = Array.from(document.querySelectorAll('#g2Grid .g2-card:not(.matched)'));
+  var byPid = {};
+  cards.forEach(function(c){
+    var p=c.dataset.pid; if(!byPid[p]) byPid[p]=[]; byPid[p].push(c);
+  });
+  var pids = Object.keys(byPid).filter(function(p){return byPid[p].length===2;});
+  if(pids.length===0) return;
+  var pick = pids[Math.floor(Math.random()*pids.length)];
+  byPid[pick].forEach(function(c){c.classList.add('sel');});
+  setTimeout(function(){byPid[pick].forEach(function(c){c.classList.remove('sel');});},1000);
+}
+
+/* ===================== GAME MATCHING 3 ===================== */
+var g3Sel = {zh:null,py:null,vi:null};
+function g3Reset(){
+  g3Sel = {zh:null,py:null,vi:null};
+  var zhList = vocabData.map(function(v,i){return {pid:i,text:v.hz};});
+  var pyList = vocabData.map(function(v,i){return {pid:i,text:v.py};});
+  var viList = vocabData.map(function(v,i){return {pid:i,text:v.mean};});
+  function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  shuf(zhList); shuf(pyList); shuf(viList);
+  document.getElementById('g3Zh').innerHTML = zhList.map(function(it){return '<div class="g3-chip zh" data-col="zh" data-pid="'+it.pid+'">'+it.text+'</div>';}).join('');
+  document.getElementById('g3Py').innerHTML = pyList.map(function(it){return '<div class="g3-chip py" data-col="py" data-pid="'+it.pid+'">'+it.text+'</div>';}).join('');
+  document.getElementById('g3Vi').innerHTML = viList.map(function(it){return '<div class="g3-chip vi" data-col="vi" data-pid="'+it.pid+'">'+it.text+'</div>';}).join('');
+  document.querySelectorAll('.g3-chip').forEach(function(c){c.addEventListener('click',function(){g3Click(c);});});
+  document.getElementById('g3Status').textContent='';
+  document.getElementById('g3Status').className='g-status';
+}
+function g3Click(c){
+  if(c.classList.contains('matched')) return;
+  var col = c.dataset.col;
+  if(g3Sel[col]===c){ c.classList.remove('sel'); g3Sel[col]=null; return; }
+  if(g3Sel[col]) g3Sel[col].classList.remove('sel');
+  c.classList.add('sel'); g3Sel[col]=c;
+  if(g3Sel.zh && g3Sel.py && g3Sel.vi){
+    var p1=g3Sel.zh.dataset.pid, p2=g3Sel.py.dataset.pid, p3=g3Sel.vi.dataset.pid;
+    var hz1 = vocabData[p1].hz, hz2 = vocabData[p2].hz, hz3 = vocabData[p3].hz;
+    
+    // Support duplicated Hanzi matches securely
+    if((p1===p2 && p2===p3) || (hz1===hz2 && hz2===hz3)){
+      ['zh','py','vi'].forEach(function(k){g3Sel[k].classList.add('matched');g3Sel[k].classList.remove('sel');});
+      g3Sel = {zh:null,py:null,vi:null};
+      var done = Array.from(document.querySelectorAll('.g3-chip')).every(function(x){return x.classList.contains('matched');});
+      if(done){
+        document.getElementById('g3Status').textContent='🎉 Hoàn thành phần 2! Ghép đúng tất cả các bộ 3.';
+        document.getElementById('g3Status').className='g-status ok';
+      } else {
+        document.getElementById('g3Status').textContent='✓ Ghép đúng bộ 3!';
+        document.getElementById('g3Status').className='g-status ok';
+      }
+    } else {
+      document.getElementById('g3Status').textContent='✗ Bộ 3 chưa khớp, thử lại.';
+      document.getElementById('g3Status').className='g-status err';
+      var s=g3Sel;
+      setTimeout(function(){
+        ['zh','py','vi'].forEach(function(k){if(s[k]) s[k].classList.remove('sel');});
+      },650);
+      g3Sel = {zh:null,py:null,vi:null};
+    }
+  }
+}
+
+/* ===================== PLACES & JOBS (Tab 5) ===================== */
+function renderPlacesGrid(id, data){
+  var html = data.map(function(d){
+    return '<div class="place-card">'+
+      '<span class="emoji">'+d.emoji+'</span>'+
+      '<div class="zh">'+d.zh+'</div>'+
+      '<div class="py">'+d.py+'</div>'+
+      '<div class="vi">'+d.vi+'</div>'+
+    '</div>';
+  }).join('');
+  document.getElementById(id).innerHTML = html;
+}
+
+/* ===================== GRAMMAR (Tab 6) ===================== */
+function renderGrammar(){
+  var box = document.getElementById('grammarBox');
+  var html = '';
+  grammarData.forEach(function(g){
+    var exs = g.examples.map(function(e,i){
+      var n = (i+1).toString().padStart(2,'0');
+      return '<div class="gr-ex">'+
+        '<div class="gr-ex-num">'+n+'</div>'+
+        '<div class="gr-ex-body">'+
+          '<div class="gr-ex-zh zh">'+e.zh+'</div>'+
+          '<div class="gr-ex-py">'+e.py+'</div>'+
+          '<div class="gr-ex-vi">'+e.vi+'</div>'+
+        '</div>'+
+      '</div>';
+    }).join('');
+    html += '<div class="gr-point">'+
+      '<div class="gr-head">'+
+        '<div class="gr-num">'+g.num+'</div>'+
+        '<div class="gr-title">'+g.title+'</div>'+
+      '</div>'+
+      '<div class="gr-intro">'+g.intro+'</div>'+
+      '<div class="formula-mini zh">'+g.formula+'</div>'+
+      '<div class="gr-examples">'+exs+'</div>'+
+      '<div class="tip-card"><h4>💡 Ghi chú</h4><p>'+g.note+'</p></div>'+
+    '</div>';
+  });
+  box.innerHTML = html;
+}
+
+/* ===================== DIALOGUES (Tab 7) ===================== */
+function renderDialogues(){
+  var box = document.getElementById('dialogueBox');
+  var html = '';
+  dialogueData.forEach(function(d,idx){
+    var lines = d.lines.map(function(l){
+      return '<div class="dlg-line">'+
+        '<div class="dlg-role '+l.role+'">'+l.role+'</div>'+
+        '<div class="dlg-line-content">'+
+          '<div class="dlg-zh zh">'+l.zh+'</div>'+
+          '<div class="dlg-py">'+l.py+'</div>'+
+          '<div class="dlg-vi">'+l.vi+'</div>'+
+        '</div>'+
+      '</div>';
+    }).join('');
+    var fullText = d.lines.map(function(l){return l.zh;}).join(' ');
+    html += '<div class="dlg-card">'+
+      '<div class="dlg-head">'+
+        '<div class="dlg-num">'+d.num+'</div>'+
+        '<div class="dlg-place">'+
+          '<span class="dlg-place-emoji">'+d.place+'</span>'+
+          '<span class="dlg-place-zh zh">'+d.placeZh+'</span>'+
+          '<span class="dlg-place-vi">'+d.placeVi+'</span>'+
+        '</div>'+
+      '</div>'+
+      '<div class="dlg-body">'+lines+'</div>'+
+      '<div class="dlg-footer">'+
+        '<div class="dlg-teach-row">'+
+          '<button class="dlg-load-btn" onclick="loadDlg('+idx+')">📥 Tải hội thoại mẫu</button>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
+  });
+  box.innerHTML = html;
+}
+function loadDlg(idx){
+  var d = dialogueData[idx];
+  var txt = d.lines.map(function(l){return l.role+': '+l.zh;}).join('  ');
+  document.getElementById('dlgInput').value = txt;
+  dlgRender();
+  document.getElementById('dlgInput').scrollIntoView({behavior:'smooth',block:'center'});
+  showToast('Đã tải đoạn '+d.num);
+}
+
+/* ===================== TOAST ===================== */
+var toastTimer;
+function showToast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){t.classList.remove('show');},1800);
+}
+
+/* ===================== INIT ===================== */
+document.addEventListener('DOMContentLoaded',function(){
+  renderVocab();
+  updateFlashcard();
+  renderGrammar();
+  renderDialogues();
+  renderPlacesGrid('placesGrid', PLACES);
+  renderPlacesGrid('jobsGrid', JOBS);
+  renderPlacesGrid('posGrid', POSITIONS);
+});
+</script>
+</body>
+</html>
